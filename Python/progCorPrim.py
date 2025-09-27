@@ -1,6 +1,6 @@
 cor = input("Digite o nome de uma cor primária: ").strip().lower()
 
-if cor == "vermelho":
+if cor == "vermelhoo":
     print("VERMELHO: calor, energia, perigo")
 elif cor == "azul":
     print("AZUL: calma, inteligência, frio")

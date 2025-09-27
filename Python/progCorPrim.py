@@ -7,4 +7,4 @@ elif cor == "azul":
 elif cor == "amarelo":
     print("AMARELO: alegria, riqueza, luz")
 else:
-    print("Essa cor não faz parte das cores primárias!")
+    print("Essa cor não faz parte das cores primárias")
